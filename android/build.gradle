@@ -1,6 +1,5 @@
 group 'pl.przelewy24.p24_sdk'
 version '1.0-SNAPSHOT'
-apply from: 'https://mobile.przelewy24.pl/p24lib.gradle'
 
 buildscript {
     ext.kotlin_version = '2.3.20'
@@ -19,7 +18,10 @@ rootProject.allprojects {
     repositories {
         google()
         mavenCentral()
-        p24()
+        maven {
+            url 'https://mobile.przelewy24.pl/packages/maven/'
+            content { includeGroup 'pl.przelewy24' }
+        }
     }
 }
 
