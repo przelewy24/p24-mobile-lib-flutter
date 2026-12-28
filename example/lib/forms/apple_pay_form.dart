@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:p24_sdk/p24_sdk.dart';
 import 'package:p24_sdk_example/sdk_status_widget.dart';
 

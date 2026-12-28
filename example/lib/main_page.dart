@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'dart:io' show Platform;
 
 import 'package:p24_sdk_example/forms/apple_pay_form.dart';

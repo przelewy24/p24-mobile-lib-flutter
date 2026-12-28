@@ -12,17 +12,19 @@ dependencies:
   p24_sdk:
     path: ../
 
-  cupertino_icons: ^1.0.0
+  cupertino_icons: ^2.0.0
+  material_ui: ^1.14.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^3.0.0
+  flutter_lints: ^6.0.0
 
 flutter:
   uses-material-design: true
-  # Temporary workaround for flutter/flutter#186881 (SwiftPM fails when the repo
-  # directory name != the plugin package name). Remove once the fix is in stable.
-  # Only affects this example app; consumers keep using SwiftPM.
+  # The iOS project is integrated through Swift Package Manager and does not
+  # build with it turned off, so pin it on here: a project-level setting wins
+  # over a global `flutter config --no-enable-swift-package-manager`.
+  # Only affects this example app.
   config:
-    enable-swift-package-manager: false
+    enable-swift-package-manager: true

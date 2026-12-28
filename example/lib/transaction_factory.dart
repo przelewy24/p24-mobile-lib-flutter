@@ -5,7 +5,7 @@ class TransactionFactory {
   static const firstBillingPassageAccount = 51986;
   static const secondBillingPassageAccount = 51987;
 
-  static TransactionParams getTestTransaction({required merchantId, required String crc, required int amount, required String description, int? method}){
+  static TransactionParams getTestTransaction({required int merchantId, required String crc, required int amount, required String description, int? method}){
     return TransactionParams(
       merchantId: merchantId,
       crc: crc,

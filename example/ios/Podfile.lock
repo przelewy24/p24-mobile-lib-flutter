@@ -1,21 +1,15 @@
 PODS:
   - Flutter (1.0.0)
-  - p24_sdk (0.0.1):
-    - Flutter
 
 DEPENDENCIES:
   - Flutter (from `Flutter`)
-  - p24_sdk (from `.symlinks/plugins/p24_sdk/ios`)
 
 EXTERNAL SOURCES:
   Flutter:
     :path: Flutter
-  p24_sdk:
-    :path: ".symlinks/plugins/p24_sdk/ios"
 
 SPEC CHECKSUMS:
   Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
-  p24_sdk: 3831de69ae5af1a785eda868b332ca571c14b701
 
 PODFILE CHECKSUM: 57c8aed26fba39d3ec9424816221f294a07c58eb
 

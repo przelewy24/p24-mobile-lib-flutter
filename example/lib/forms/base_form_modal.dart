@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:p24_sdk_example/forms/base_modal_form_toolbar.dart';
 
 class BaseFormModal extends StatelessWidget {

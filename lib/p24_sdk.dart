@@ -1,5 +1,3 @@
-library p24_sdk;
-
 export 'package:p24_sdk/apple_pay/apple_pay_exchange_result.dart';
 export 'package:p24_sdk/apple_pay/apple_pay_params.dart';
 export 'package:p24_sdk/apple_pay/apple_pay_registrar_channel.dart';
